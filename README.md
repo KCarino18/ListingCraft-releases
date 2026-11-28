@@ -1,4 +1,4 @@
-# ListingCraft releases
+﻿# ListingCraft releases
 
 Public installers and the update feed for ListingCraft (KC Labs).
 

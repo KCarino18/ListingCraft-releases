@@ -1,7 +1,7 @@
-{
-  "version": "1.0.1",
-  "packageUrl": "https://github.com/KCarino18/ListingCraft-releases/releases/download/v1.0.1/ListingCraft-1.0.1-Setup.exe",
-  "packageSha256": "963b16513c2fc91263afe9956b0c2073a2c7b7c6a07be329683f9994759ca9d1",
+﻿{
+  "version": "1.0.2",
+  "packageUrl": "https://github.com/KCarino18/ListingCraft-releases/releases/download/v1.0.2/ListingCraft-1.0.2-Setup.exe",
+  "packageSha256": "7c575ea56f5fe987710c584e37f6c68ecddd05e96749b3d27e6f157ca1eb9f18",
   "signature": null,
   "minOs": "windows11",
   "channel": "stable"
